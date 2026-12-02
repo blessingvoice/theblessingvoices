@@ -1,30 +1,48 @@
 [
   {
-    "id": "athlete-soldier-farmer-paul",
-    "title": "Athlete, Soldier, Farmer (Paul)",
-    "collection": "parables-and-metaphors",
-    "scripture": "2 Timothy 2:3–6",
-    "summary": "Consider focused service, disciplined effort, and patient labour through three illustrations.",
-    "pdf": "booklets/athlete-soldier-farmer-paul.pdf",
-    "image": "images/athlete-soldier-farmer-paul.jpg"
+    "id": "jesus-calms-a-storm",
+    "title": "Jesus Calms a Storm",
+    "collection": "miracles",
+    "scripture": "Matthew 8:23–27; Mark 4:35–41; Luke 8:22–25",
+    "summary": "Read how Jesus brings calm to a storm on the Sea of Galilee and calls his disciples to trust.",
+    "pdf": "booklets/jesus-calms-a-storm.pdf",
+    "image": "images/jesus-calms-a-storm.jpg"
   },
   {
-    "id": "city-on-a-hill",
-    "title": "City on a Hill",
-    "collection": "parables-and-metaphors",
-    "scripture": "Matthew 5:14–16",
-    "summary": "Explore the image of a visible city within Jesus’ teaching about light.",
-    "pdf": "booklets/city-on-a-hill.pdf",
-    "image": "images/city-on-a-hill.jpg"
+    "id": "jesus-directs-the-catching-of-a-large-number-of-fish",
+    "title": "Jesus Directs the Catching of a Large Number of Fish",
+    "collection": "miracles",
+    "scripture": "Luke 5:1–11; John 21:1–14",
+    "summary": "Follow two Gospel accounts in which Jesus directs his disciples to an abundant catch of fish.",
+    "pdf": "booklets/jesus-directs-the-catching-of-a-large-number-of-fish.pdf",
+    "image": "images/jesus-directs-the-catching-of-a-large-number-of-fish.jpg"
   },
   {
-    "id": "cloth-and-wineskins",
-    "title": "Cloth and Wineskins",
-    "collection": "parables-and-metaphors",
-    "scripture": "Matthew 9:16–17; Mark 2:21–22; Luke 5:36–39",
-    "summary": "Consider Jesus’ paired illustrations of a new patch and new wine.",
-    "pdf": "booklets/cloth-and-wineskins.pdf",
-    "image": "images/cloth-and-wineskins.jpg"
+    "id": "jesus-feeds-the-4000",
+    "title": "Jesus Feeds the 4,000",
+    "collection": "miracles",
+    "scripture": "Matthew 15:32–39; Mark 8:1–10",
+    "summary": "Read how Jesus feeds a hungry crowd with seven loaves and a few small fish.",
+    "pdf": "booklets/jesus-feeds-the-4000.pdf",
+    "image": "images/jesus-feeds-the-4000.jpg"
+  },
+  {
+    "id": "jesus-feeds-the-5000",
+    "title": "Jesus Feeds the 5,000",
+    "collection": "miracles",
+    "scripture": "Matthew 14:13–21; Mark 6:30–44; Luke 9:10–17; John 6:1–15",
+    "summary": "See how Jesus feeds a large crowd with five loaves and two fish.",
+    "pdf": "booklets/jesus-feeds-the-5000.pdf",
+    "image": "images/jesus-feeds-the-5000.jpg"
+  },
+  {
+    "id": "jesus-finds-a-coin-in-a-fishs-mouth",
+    "title": "Jesus Finds a Coin in a Fish’s Mouth",
+    "collection": "miracles",
+    "scripture": "Matthew 17:24–27",
+    "summary": "Explore the account of Peter finding a coin in a fish to pay the temple tax.",
+    "pdf": "booklets/jesus-finds-a-coin-in-a-fishs-mouth.pdf",
+    "image": "images/jesus-finds-a-coin-in-a-fishs-mouth.jpg"
   },
   {
     "id": "jesus-heals-a-centurions-servant",
@@ -189,6 +207,204 @@
     "image": "images/jesus-heals-two-blind-men.jpg"
   },
   {
+    "id": "jesus-raises-jairus-daughter",
+    "title": "Jesus Raises Jairus’ Daughter",
+    "collection": "miracles",
+    "scripture": "Matthew 9:18–26; Mark 5:21–43; Luke 8:40–56",
+    "summary": "Follow Jairus’ appeal to Jesus and the restoration of his daughter to life.",
+    "pdf": "booklets/jesus-raises-jairus-daughter.pdf",
+    "image": "images/jesus-raises-jairus-daughter.jpg"
+  },
+  {
+    "id": "jesus-raises-lazarus-from-the-dead",
+    "title": "Jesus Raises Lazarus from the Dead",
+    "collection": "miracles",
+    "scripture": "John 11:1–44",
+    "summary": "Read how Jesus comes to Mary and Martha and calls Lazarus out of the tomb.",
+    "pdf": "booklets/jesus-raises-lazarus-from-the-dead.pdf",
+    "image": "images/jesus-raises-lazarus-from-the-dead.jpg"
+  },
+  {
+    "id": "jesus-raises-the-widows-son-at-nain",
+    "title": "Jesus Raises the Widow’s Son at Nain",
+    "collection": "miracles",
+    "scripture": "Luke 7:11–17",
+    "summary": "Read how Jesus meets a grieving widow at Nain and restores her son to life.",
+    "pdf": "booklets/jesus-raises-the-widows-son-at-nain.pdf",
+    "image": "images/jesus-raises-the-widows-son-at-nain.jpg"
+  },
+  {
+    "id": "jesus-turns-water-into-wine",
+    "title": "Jesus Turns Water into Wine",
+    "collection": "miracles",
+    "scripture": "John 2:1–11",
+    "summary": "Explore how Jesus reveals his glory and responds with care at a wedding in Cana.",
+    "pdf": "booklets/jesus-turns-water-into-wine.pdf",
+    "image": "images/jesus-turns-water-into-wine.jpg"
+  },
+  {
+    "id": "jesus-walks-on-water",
+    "title": "Jesus Walks on Water",
+    "collection": "miracles",
+    "scripture": "Matthew 14:22–33; Mark 6:45–52; John 6:16–21",
+    "summary": "Follow the disciples’ night crossing as Jesus comes to them across the lake.",
+    "pdf": "booklets/jesus-walks-on-water.pdf",
+    "image": "images/jesus-walks-on-water.jpg"
+  },
+  {
+    "id": "jesus-withers-a-fig-tree",
+    "title": "Jesus Withers a Fig Tree",
+    "collection": "miracles",
+    "scripture": "Matthew 21:18–22; Mark 11:12–14, 20–25",
+    "summary": "Read Jesus’ teaching and the disciples’ response after the fig tree withers.",
+    "pdf": "booklets/jesus-withers-a-fig-tree.pdf",
+    "image": "images/jesus-withers-a-fig-tree.jpg"
+  },
+  {
+    "id": "paul-casts-out-a-spirit-of-divination",
+    "title": "Paul Casts Out a Spirit of Divination",
+    "collection": "miracles",
+    "scripture": "Acts 16:16–18",
+    "summary": "Follow Paul and Silas in Philippi as they encounter an enslaved woman exploited for profit.",
+    "pdf": "booklets/paul-casts-out-a-spirit-of-divination.pdf",
+    "image": "images/paul-casts-out-a-spirit-of-divination.jpg"
+  },
+  {
+    "id": "paul-heals-a-man-in-lystra",
+    "title": "Paul Heals a Man in Lystra",
+    "collection": "miracles",
+    "scripture": "Acts 14:8–10",
+    "summary": "Read how Paul speaks to a man in Lystra who had never been able to walk.",
+    "pdf": "booklets/paul-heals-a-man-in-lystra.pdf",
+    "image": "images/paul-heals-a-man-in-lystra.jpg"
+  },
+  {
+    "id": "paul-heals-the-father-of-publius",
+    "title": "Paul Heals the Father of Publius",
+    "collection": "miracles",
+    "scripture": "Acts 28:7–10",
+    "summary": "Read how Paul prays for Publius’ father on the island of Malta.",
+    "pdf": "booklets/paul-heals-the-father-of-publius.pdf",
+    "image": "images/paul-heals-the-father-of-publius.jpg"
+  },
+  {
+    "id": "paul-survives-a-snake-bite",
+    "title": "Paul Survives a Snake Bite",
+    "collection": "miracles",
+    "scripture": "Acts 28:1–6",
+    "summary": "Read how Paul survives a viper bite after the shipwreck on Malta.",
+    "pdf": "booklets/paul-survives-a-snake-bite.pdf",
+    "image": "images/paul-survives-a-snake-bite.jpg"
+  },
+  {
+    "id": "peter-heals-a-crippled-beggar",
+    "title": "Peter Heals a Crippled Beggar",
+    "collection": "miracles",
+    "scripture": "Acts 3:1–10",
+    "summary": "See how Peter offers a man at the temple gate healing in the name of Jesus.",
+    "pdf": "booklets/peter-heals-a-crippled-beggar.pdf",
+    "image": "images/peter-heals-a-crippled-beggar.jpg"
+  },
+  {
+    "id": "peter-heals-a-paralytic-aeneas",
+    "title": "Peter Heals a Paralytic (Aeneas)",
+    "collection": "miracles",
+    "scripture": "Acts 9:32–35",
+    "summary": "See how Peter tells Aeneas that Jesus Christ heals him and invites him to get up.",
+    "pdf": "booklets/peter-heals-a-paralytic-aeneas.pdf",
+    "image": "images/peter-heals-a-paralytic-aeneas.jpg"
+  },
+  {
+    "id": "peter-heals-many-in-jerusalem",
+    "title": "Peter Heals Many in Jerusalem",
+    "collection": "miracles",
+    "scripture": "Acts 5:12–16",
+    "summary": "Read how many sick people came to the apostles in Jerusalem and were healed.",
+    "pdf": "booklets/peter-heals-many-in-jerusalem.pdf",
+    "image": "images/peter-heals-many-in-jerusalem.jpg"
+  },
+  {
+    "id": "peter-raises-tabitha-dorcas-from-the-dead",
+    "title": "Peter Raises Tabitha (Dorcas) from the Dead",
+    "collection": "miracles",
+    "scripture": "Acts 9:36–43",
+    "summary": "Read how Peter responds to the grief of Tabitha’s community in Joppa.",
+    "pdf": "booklets/peter-raises-tabitha-dorcas-from-the-dead.pdf",
+    "image": "images/peter-raises-tabitha-dorcas-from-the-dead.jpg"
+  },
+  {
+    "id": "a-mirror-james",
+    "title": "A Mirror (James)",
+    "collection": "parables-and-metaphors",
+    "scripture": "James 1:23–25",
+    "summary": "Reflect on the difference between hearing God’s Word and putting it into practice.",
+    "pdf": "booklets/a-mirror-james.pdf",
+    "image": "images/a-mirror-james.jpg"
+  },
+  {
+    "id": "a-race-paul",
+    "title": "A Race (Paul)",
+    "collection": "parables-and-metaphors",
+    "scripture": "1 Corinthians 9:24–27",
+    "summary": "Reflect on disciplined effort and purposeful perseverance through Paul’s athletic imagery.",
+    "pdf": "booklets/a-race-paul.pdf",
+    "image": "images/a-race-paul.png"
+  },
+  {
+    "id": "a-raging-fire-james",
+    "title": "A Raging Fire (James)",
+    "collection": "parables-and-metaphors",
+    "scripture": "James 3:5–6",
+    "summary": "Consider the far-reaching effects of speech through James’ image of a small fire.",
+    "pdf": "booklets/a-raging-fire-james.pdf",
+    "image": "images/a-raging-fire-james.jpg"
+  },
+  {
+    "id": "athlete-soldier-farmer-paul",
+    "title": "Athlete, Soldier, Farmer (Paul)",
+    "collection": "parables-and-metaphors",
+    "scripture": "2 Timothy 2:3–6",
+    "summary": "Consider focused service, disciplined effort, and patient labour through three illustrations.",
+    "pdf": "booklets/athlete-soldier-farmer-paul.pdf",
+    "image": "images/athlete-soldier-farmer-paul.jpg"
+  },
+  {
+    "id": "city-on-a-hill",
+    "title": "City on a Hill",
+    "collection": "parables-and-metaphors",
+    "scripture": "Matthew 5:14–16",
+    "summary": "Explore the image of a visible city within Jesus’ teaching about light.",
+    "pdf": "booklets/city-on-a-hill.pdf",
+    "image": "images/city-on-a-hill.jpg"
+  },
+  {
+    "id": "cloth-and-wineskins",
+    "title": "Cloth and Wineskins",
+    "collection": "parables-and-metaphors",
+    "scripture": "Matthew 9:16–17; Mark 2:21–22; Luke 5:36–39",
+    "summary": "Consider Jesus’ paired illustrations of a new patch and new wine.",
+    "pdf": "booklets/cloth-and-wineskins.pdf",
+    "image": "images/cloth-and-wineskins.jpg"
+  },
+  {
+    "id": "fruit-of-the-spirit-paul",
+    "title": "Fruit of the Spirit (Paul)",
+    "collection": "parables-and-metaphors",
+    "scripture": "Galatians 5:22–23",
+    "summary": "Reflect on the character of a life shaped by the Spirit.",
+    "pdf": "booklets/fruit-of-the-spirit-paul.pdf",
+    "image": "images/fruit-of-the-spirit-paul.jpg"
+  },
+  {
+    "id": "jesus-as-the-cornerstone-peter",
+    "title": "Jesus as the Cornerstone (Peter)",
+    "collection": "parables-and-metaphors",
+    "scripture": "1 Peter 2:6–8",
+    "summary": "Consider the cornerstone image and the call to trust Christ.",
+    "pdf": "booklets/jesus-as-the-cornerstone-peter.pdf",
+    "image": "images/jesus-as-the-cornerstone-peter.jpg"
+  },
+  {
     "id": "lamp-on-a-stand",
     "title": "Lamp on a Stand",
     "collection": "parables-and-metaphors",
@@ -261,6 +477,15 @@
     "image": "images/the-blind-leading-the-blind.jpg"
   },
   {
+    "id": "the-body-and-the-bread-paul",
+    "title": "The Body and the Bread (Paul)",
+    "collection": "parables-and-metaphors",
+    "scripture": "1 Corinthians 10:16–17; 11:23–26",
+    "summary": "Reflect on shared bread, participation in Christ, and remembrance at the Lord’s Supper.",
+    "pdf": "booklets/the-body-and-the-bread-paul.pdf",
+    "image": "images/the-body-and-the-bread-paul.jpg"
+  },
+  {
     "id": "the-body-of-christ-paul",
     "title": "The Body of Christ (Paul)",
     "collection": "parables-and-metaphors",
@@ -313,6 +538,15 @@
     "summary": "Explore harvest imagery in Jesus’ call to prayer and participation in God’s work.",
     "pdf": "booklets/the-harvest.pdf",
     "image": "images/the-harvest.jpg"
+  },
+  {
+    "id": "the-light-in-darkness-john",
+    "title": "The Light in Darkness (John)",
+    "collection": "parables-and-metaphors",
+    "scripture": "John 1:4–5; 1 John 1:5–7",
+    "summary": "Explore the imagery of light, life, and truthful fellowship in John’s writings.",
+    "pdf": "booklets/the-light-in-darkness-john.pdf",
+    "image": "images/the-light-in-darkness-john.jpg"
   },
   {
     "id": "the-parable-of-the-cost-of-discipleship",
@@ -495,6 +729,15 @@
     "image": "images/the-parable-of-the-yeast.png"
   },
   {
+    "id": "the-sower-paul",
+    "title": "The Sower (Paul)",
+    "collection": "parables-and-metaphors",
+    "scripture": "Galatians 6:7–9",
+    "summary": "Explore sowing and reaping as an image of choices, perseverance, and life in the Spirit.",
+    "pdf": "booklets/the-sower-paul.pdf",
+    "image": "images/the-sower-paul.jpg"
+  },
+  {
     "id": "the-strong-man",
     "title": "The Strong Man",
     "collection": "parables-and-metaphors",
@@ -502,6 +745,15 @@
     "summary": "Explore the strong-man illustration in Jesus’ response to accusations about his authority.",
     "pdf": "booklets/the-strong-man.pdf",
     "image": "images/the-strong-man.jpg"
+  },
+  {
+    "id": "the-temple-of-the-holy-spirit-paul",
+    "title": "The Temple of the Holy Spirit (Paul)",
+    "collection": "parables-and-metaphors",
+    "scripture": "1 Corinthians 6:19–20",
+    "summary": "Consider Paul’s teaching about the body, belonging to God, and honouring him.",
+    "pdf": "booklets/the-temple-of-the-holy-spirit-paul.pdf",
+    "image": "images/the-temple-of-the-holy-spirit-paul.jpg"
   },
   {
     "id": "the-vine-and-the-branches",
@@ -520,86 +772,5 @@
     "summary": "Reflect on Jesus’ answer to Thomas and his teaching about coming to the Father.",
     "pdf": "booklets/the-way-the-truth-and-the-life.pdf",
     "image": "images/the-way-the-truth-and-the-life.jpg"
-  },
-  {
-    "id": "a-mirror-james",
-    "title": "A Mirror (James)",
-    "collection": "parables-and-metaphors",
-    "scripture": "James 1:23–25",
-    "summary": "Reflect on the difference between hearing God’s Word and putting it into practice.",
-    "pdf": "booklets/a-mirror-james.pdf",
-    "image": "images/a-mirror-james.jpg"
-  },
-  {
-    "id": "a-race-paul",
-    "title": "A Race (Paul)",
-    "collection": "parables-and-metaphors",
-    "scripture": "1 Corinthians 9:24–27",
-    "summary": "Reflect on disciplined effort and purposeful perseverance through Paul’s athletic imagery.",
-    "pdf": "booklets/a-race-paul.pdf",
-    "image": "images/a-race-paul.png"
-  },
-  {
-    "id": "a-raging-fire-james",
-    "title": "A Raging Fire (James)",
-    "collection": "parables-and-metaphors",
-    "scripture": "James 3:5–6",
-    "summary": "Consider the far-reaching effects of speech through James’ image of a small fire.",
-    "pdf": "booklets/a-raging-fire-james.pdf",
-    "image": "images/a-raging-fire-james.jpg"
-  },
-  {
-    "id": "fruit-of-the-spirit-paul",
-    "title": "Fruit of the Spirit (Paul)",
-    "collection": "parables-and-metaphors",
-    "scripture": "Galatians 5:22–23",
-    "summary": "Reflect on the character of a life shaped by the Spirit.",
-    "pdf": "booklets/fruit-of-the-spirit-paul.pdf",
-    "image": "images/fruit-of-the-spirit-paul.jpg"
-  },
-  {
-    "id": "jesus-as-the-cornerstone-peter",
-    "title": "Jesus as the Cornerstone (Peter)",
-    "collection": "parables-and-metaphors",
-    "scripture": "1 Peter 2:6–8",
-    "summary": "Consider the cornerstone image and the call to trust Christ.",
-    "pdf": "booklets/jesus-as-the-cornerstone-peter.pdf",
-    "image": "images/jesus-as-the-cornerstone-peter.jpg"
-  },
-  {
-    "id": "the-body-and-the-bread-paul",
-    "title": "The Body and the Bread (Paul)",
-    "collection": "parables-and-metaphors",
-    "scripture": "1 Corinthians 10:16–17; 11:23–26",
-    "summary": "Reflect on shared bread, participation in Christ, and remembrance at the Lord’s Supper.",
-    "pdf": "booklets/the-body-and-the-bread-paul.pdf",
-    "image": "images/the-body-and-the-bread-paul.jpg"
-  },
-  {
-    "id": "the-light-in-darkness-john",
-    "title": "The Light in Darkness (John)",
-    "collection": "parables-and-metaphors",
-    "scripture": "John 1:4–5; 1 John 1:5–7",
-    "summary": "Explore the imagery of light, life, and truthful fellowship in John’s writings.",
-    "pdf": "booklets/the-light-in-darkness-john.pdf",
-    "image": "images/the-light-in-darkness-john.jpg"
-  },
-  {
-    "id": "the-sower-paul",
-    "title": "The Sower (Paul)",
-    "collection": "parables-and-metaphors",
-    "scripture": "Galatians 6:7–9",
-    "summary": "Explore sowing and reaping as an image of choices, perseverance, and life in the Spirit.",
-    "pdf": "booklets/the-sower-paul.pdf",
-    "image": "images/the-sower-paul.jpg"
-  },
-  {
-    "id": "the-temple-of-the-holy-spirit-paul",
-    "title": "The Temple of the Holy Spirit (Paul)",
-    "collection": "parables-and-metaphors",
-    "scripture": "1 Corinthians 6:19–20",
-    "summary": "Consider Paul’s teaching about the body, belonging to God, and honouring him.",
-    "pdf": "booklets/the-temple-of-the-holy-spirit-paul.pdf",
-    "image": "images/the-temple-of-the-holy-spirit-paul.jpg"
   }
 ]
